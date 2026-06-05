@@ -1,0 +1,6 @@
+
+> hazard-zone-warning-simulation@0.1.0 server
+> node server/index.mjs
+
+SafeDriver hazard simulation API running on http://127.0.0.1:8787
+Using Firebase Admin SDK: E:\SafeDriver Backend\safe-driver-backend\firebase-admin-sdk\serviceAccountKey.json
